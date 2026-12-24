@@ -21,7 +21,5 @@
           {type} - Build type
           {incr} - Incremental version
     -->
-    <string name="updater_server_url" translatable="false">https://raw.githubusercontent.com/lvd3767/android_vendor_crDroidOTA/unofficial/hero2lte.json</string>
-    <string name="updater_changelog_url" translatable="false">https://raw.githubusercontent.com/lvd3767/android_vendor_crDroidOTA/unofficial/hero2lte_changelog.txt</string>
     <string name="menu_changelog_url" translatable="false">https://ivanmeler.github.io/changes/hero2lte-21.html</string>
 </resources>
